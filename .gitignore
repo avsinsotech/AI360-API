@@ -1,0 +1,26 @@
+[Bb]in/
+[Oo]bj/
+# Visual Studio Code
+.vscode/
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+# macOS
+.DS_Store
+# Databases
+*.db
+!tushgpt.db # Usually we want to keep the db if it is small, but for now lets ignore it
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+# Logs
+*.log
+# Publishing
+publish_output/
+# Environment
+appsettings.Development.json
